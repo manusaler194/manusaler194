@@ -29,3 +29,4 @@ uman break, LSP, VS Code ext & browser playground |
 
 ### Connect
 - GitHub: [@manusaler194](https://github.com/manusaler194)
+- LinkedIn: [Manuel Rubio Torrentí](https://www.linkedin.com/in/manuel-rubio-torrent%C3%AD-152284384/)
