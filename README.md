@@ -1,4 +1,4 @@
-# Hi, I'm Manu Rubio 👋
+﻿# Hi, I'm Manu Rubio 👋
 
 Web & Multimedia Developer focused on **compilers, WebAssembly, 3D graphics, AI tooling (MCP), and Full-Stack applications**.
 
@@ -29,4 +29,4 @@ uman break, LSP, VS Code ext & browser playground |
 
 ### Connect
 - GitHub: [@manusaler194](https://github.com/manusaler194)
-- LinkedIn: [Manuel Rubio Torrentí](https://www.linkedin.com/in/manuel-rubio-torrent%C3%AD-152284384/)
+- LinkedIn: [Manuel Rubio Torrentí](https://www.linkedin.com/in/manuel-rubio-torrenti/)
